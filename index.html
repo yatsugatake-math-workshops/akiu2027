@@ -89,6 +89,33 @@ dea<!DOCTYPE html>
     border-radius: 8px; /* 角を少し丸くする */
     margin-bottom: 20px;
 }
+/* タイトル直下の日付（左）とオーガナイザー（右）を横並びにする設定 */
+.hero-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-top: 1rem;
+}
+.hero-organizers {
+    text-align: right;
+    font-size: 0.85rem;
+    color: #666;
+    line-height: 1.4;
+}
+.hero-organizers strong {
+    color: var(--primary-color);
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    .hero-meta {
+        flex-direction: column;
+    }
+    .hero-organizers {
+        text-align: left; /* スマホでは左揃えにして見やすく */
+    }
+}
     </style>
 </head>
 <body>
@@ -109,13 +136,27 @@ dea<!DOCTYPE html>
         <img src="coverfoto.jpeg" alt="Akiu Scenery" class="top-banner">
         
         <h1>From the Hidden Depths:<br>New Currents in Arithmetic and Motivic Geometry</h1>
-        <p style="font-size: 1.2rem; color: #555; font-weight: 500;">March 23 – 26 (Tue-Fri), 2027</p>
+        
+        <div class="hero-meta">
+            <p style="font-size: 1.2rem; color: #555; font-weight: 500; margin: 0;">March 23 – 26 (Tue-Fri), 2027</p>
+            
+            <div class="hero-organizers">
+                <strong>Organizers:</strong><br>
+                Ko Aoki (Copenhagen)<br>
+                Federico Binda (Milan)<br>
+                Naoki Imai (Tokyo)<br>
+                Wataru Kai (Tohoku)<br>
+                Alberto Merici (Heidelberg)<br>
+                Hiroyasu Miyazaki (NTT)<br>
+                Shuji Saito (Tokyo)
+            </div>
+        </div>
     </section>
 
     <section id="about">
         <h2>General Information</h2>
         <table class="info-table">
-            <tr><td>Dates</td><td>March 23 (Tue) – 26 (Fri), 2027</td></tr>
+            <tr><td>Dates</td><td>March 23 (Tue) – 26 (Fri), 2027<br><span style="font-size: 0.9rem; color: #666;">(Starts in the afternoon on Tue; ends at noon on Fri)</span></td></tr>
             <tr><td>Location</td><td><a href="https://www.hotel-sakan.com/en/" target="_blank">Hotel Sakan</a>, Akiu, Sendai, Japan</td></tr>
             <tr>
     <td>Registration</td>
@@ -127,19 +168,7 @@ dea<!DOCTYPE html>
         </table>
     </section>
 
-    <section id="organizers">
-        <h2>Organizers</h2>
-        <ul style="list-style-type: none; padding: 0;">
-            <li>Ko Aoki (Copenhagen)</li>
-            <li>Federico Binda (Milan)</li>
-            <li>Naoki Imai (Tokyo)</li>
-            <li>Wataru Kai (Tohoku)</li>
-            <li>Alberto Merici (Heidelberg)</li>
-            <li>Hiroyasu Miyazaki (NTT)</li>
-            <li>Shuji Saito (Tokyo)</li>
-        </ul>
-        
-    </section>
+    
 
     <section id="speakers">
         <h2>Speakers</h2>
@@ -163,23 +192,23 @@ dea<!DOCTYPE html>
         <h2>Tentative Schedule</h2>
         <div class="schedule-grid">
             <div class="day-title">Tuesday, March 23</div>
-            <div class="time">14:15-15:15</div><div>Talk 1</div>
-            <div class="time">15:30-16:30</div><div>Talk 2</div>
+            <div class="time">14:15-15:15</div><div>Talk 1: Elmanto</div>
+            <div class="time">15:30-16:30</div><div>Talk 2: Aoki</div>
 
             <div class="day-title">Wednesday, March 24</div>
-            <div class="time">09:30-10:30</div><div>Talk 3</div>
-            <div class="time">10:45-11:45</div><div>Talk 4</div>
+            <div class="time">09:30-10:30</div><div>Talk 3: Yang</div>
+            <div class="time">10:45-11:45</div><div>Talk 4: Koshikawa</div>
             <div class="time">Afternoon</div><div>Free discussion</div>
 
             <div class="day-title">Thursday, March 25</div>
-            <div class="time">09:30-10:30</div><div>Talk 5</div>
-            <div class="time">10:45-11:45</div><div>Talk 6</div>
-            <div class="time">14:15-15:15</div><div>Talk 7</div>
-            <div class="time">15:30-16:30</div><div>Talk 8</div>
+            <div class="time">09:30-10:30</div><div>Talk 5: Pagano</div>
+            <div class="time">10:45-11:45</div><div>Talk 6: Koymans</div>
+            <div class="time">14:15-15:15</div><div>Talk 7: Takamatsu</div>
+            <div class="time">15:30-16:30</div><div>Talk 8: Yamada</div>
 
             <div class="day-title">Friday, March 26</div>
-            <div class="time">10:00-11:00</div><div>Talk 9</div>
-            <div class="time">11:15-12:15</div><div>Talk 10</div>
+            <div class="time">10:00-11:00</div><div>Talk 9: Imai</div>
+            <div class="time">11:15-12:15</div><div>Talk 10: Ito</div>
         </div>
         
     </section>
